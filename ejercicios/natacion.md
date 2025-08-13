@@ -15,3 +15,8 @@ La natación es un ejercicio cardiovascular y de fuerza de bajo impacto que trab
 3. Realiza series de nado a diferentes intensidades, alternando esfuerzo y recuperación.
 4. Mantén una técnica correcta para optimizar el rendimiento y evitar lesiones.
 5. Finaliza con 5 minutos de nado suave y estiramientos fuera del agua.
+
+## Consejos
+- Usa gafas y gorro para mayor comodidad.
+- Concéntrate en la respiración rítmica y el movimiento coordinado.
+- Ajusta la intensidad y duración según tu condición física.
