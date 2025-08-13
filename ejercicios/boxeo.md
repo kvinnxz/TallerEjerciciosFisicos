@@ -9,3 +9,10 @@ El boxeo es un deporte y entrenamiento físico que combina ejercicios cardiovasc
 - Aumenta la fuerza y potencia de tren superior e inferior.
 - Desarrolla la coordinación, la agilidad y los reflejos.
 - Ayuda a liberar estrés y mejorar la confianza.
+
+## Instrucciones
+1. Realiza un calentamiento de 5-10 minutos (cuerda, movilidad articular, sombra).
+2. Practica combinaciones básicas de golpes (*jab*, *cross*, *hook*, *uppercut*).
+3. Alterna entre ejercicios de técnica y trabajo físico (bolsa, manoplas, sparring controlado).
+4. Incluye ejercicios complementarios como saltar la cuerda, burpees o abdominales.
+5. Finaliza con estiramientos y ejercicios de respiración para recuperación.
