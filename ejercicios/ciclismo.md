@@ -16,3 +16,8 @@ El ciclismo es una actividad cardiovascular que consiste en desplazarse en bicic
 4. Alterna periodos de esfuerzo y recuperación para mejorar el rendimiento.
 5. Finaliza con 5-10 minutos de pedaleo suave y estiramientos para piernas y espalda baja.
 
+
+## Consejos
+- Usa casco y equipo de seguridad si practicas al aire libre.
+- Mantente hidratado durante todo el recorrido.
+- Ajusta la resistencia o el terreno según tu nivel y objetivo.
