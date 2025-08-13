@@ -23,3 +23,11 @@ Realiza ejercicios de fuerza (sentadillas, flexiones, levantamiento de pesas, pl
 Descansa 30-90 segundos entre series, según la intensidad.
 
 Finaliza con un enfriamiento y estiramientos para los músculos trabajados.
+
+# Consejos
+
+Usa una técnica correcta para evitar lesiones.
+
+Aumenta el peso o la resistencia de forma progresiva.
+
+Alterna grupos musculares para favorecer la recuperación.
