@@ -8,3 +8,10 @@ El pilates es un método de entrenamiento que se centra en fortalecer el core, m
 - Mejora la postura y el equilibrio.
 - Aumenta la flexibilidad y la coordinación.
 - Reduce el riesgo de lesiones y alivia dolores musculares.
+
+## Instrucciones
+1. Elige un espacio amplio y una colchoneta cómoda.
+2. Comienza con ejercicios de respiración y activación del core.
+3. Realiza movimientos como *hundred*, *roll-up*, *single leg stretch* o *plank*.
+4. Haz **8-12 repeticiones** de cada ejercicio, manteniendo un ritmo controlado.
+5. Finaliza con estiramientos suaves y relajación
