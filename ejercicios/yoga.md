@@ -16,3 +16,8 @@ El yoga es una práctica física, mental y espiritual que combina posturas, resp
 3. Realiza una secuencia de posturas (*asanas*) como *perro boca abajo*, *guerrero*, *postura del árbol* o *postura del niño*.
 4. Mantén cada postura entre 20 y 60 segundos, enfocándote en la respiración.
 5. Finaliza con una postura de relajación (*Savasana*) durante 5-10 minutos.
+
+## Consejos
+- Practica descalzo y con ropa cómoda.
+- No fuerces ninguna postura; avanza progresivamente.
+- Escucha a tu cuerpo y adapta las posturas a tus posibilidades
