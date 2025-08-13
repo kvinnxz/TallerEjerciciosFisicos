@@ -15,3 +15,8 @@ El pilates es un método de entrenamiento que se centra en fortalecer el core, m
 3. Realiza movimientos como *hundred*, *roll-up*, *single leg stretch* o *plank*.
 4. Haz **8-12 repeticiones** de cada ejercicio, manteniendo un ritmo controlado.
 5. Finaliza con estiramientos suaves y relajación
+
+## Consejos
+- Mantén el abdomen contraído y la espalda alineada en todo momento.
+- Concéntrate en la calidad del movimiento, no en la cantidad.
+- Utiliza accesorios como bandas elásticas o pelotas para variar la rutina.
