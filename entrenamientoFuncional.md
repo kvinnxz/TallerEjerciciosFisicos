@@ -15,3 +15,8 @@ El entrenamiento funcional es un tipo de ejercicio que se enfoca en mejorar los 
 3. Trabaja en circuitos de **6-8 ejercicios**, con **30-60 segundos** de trabajo y **15-30 segundos** de descanso entre ellos.
 4. Completa 3-4 rondas, descansando 1-2 minutos entre rondas.
 5. Finaliza con estiramientos y ejercicios de respiración.
+
+## Consejos
+- Prioriza la técnica sobre la velocidad o el peso.
+- Combina ejercicios que involucren tren superior, inferior y core.
+- Ajusta la intensidad según tu nivel de condición física.
